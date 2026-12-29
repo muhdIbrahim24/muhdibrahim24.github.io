@@ -1,0 +1,18 @@
+# Stays on this computer and never reaches GitHub. Everything else in this
+# folder is part of the website and is published by deploy.bat.
+deploy.bat
+Claude outputs/
+_to_delete/
+
+# Full-quality originals, kept for future changes
+/originals/
+
+# Windows, OneDrive and macOS clutter
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+~$*
+*.tmp
+.DS_Store
+._*
